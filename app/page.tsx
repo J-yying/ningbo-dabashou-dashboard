@@ -170,7 +170,7 @@ function RecoveryStructure() {
       </div>
       <div className="material-share-row">
         <div><span>废纸占比</span><strong>{PAPER_SHARE.toFixed(1)}%</strong></div>
-        <div><span>塑料占比</span><strong>{PLASTIC_SHARE.toFixed(1)}%</strong><small>含饮料瓶</small></div>
+        <div><span>塑料占比</span><strong>{PLASTIC_SHARE.toFixed(1)}%</strong><small>（含饮料瓶）</small></div>
       </div>
     </div>
   );
@@ -261,7 +261,7 @@ function OverviewTable({
                 return (
                   <tr key={district.name}>
                     <th>{district.shortName}</th>
-                    <td><b className={district.completion >= 80 ? "good-value" : ""}>{district.completion}%</b></td>
+                    <td><b>{district.completion}%</b></td>
                     <td>{district.total.toFixed(1)}吨</td>
                     <td>¥{currency(district.profit)}</td>
                     <td>{districtMedian === null ? "—" : `¥${currency(districtMedian)}`}</td>
@@ -322,7 +322,6 @@ function RecoveryDetails() {
     <section className="detail-panel">
       <div className="detail-summary recovery-summary">
         <span>全市回收量</span><div><strong>{RECOVERY_TOTAL}</strong><small>吨</small></div>
-        <p>目标完成率 {RECOVERY_RATE}% · 废纸 {PAPER_SHARE.toFixed(1)}% · 塑料 {PLASTIC_SHARE.toFixed(1)}%</p>
       </div>
       <div className="legend-row">
         <span><i className="legend-dot indoor" />箱内</span><span><i className="legend-dot outdoor" />箱外</span>
@@ -337,8 +336,14 @@ function RecoveryDetails() {
             <article className={`district-card ${isOpen ? "is-open" : ""}`} key={district.name}>
               <button className="district-toggle" type="button" aria-expanded={isOpen} onClick={() => setOpenDistrict(isOpen ? null : district.name)}>
                 <div className="district-top">
-                  <div><strong>{district.name}</strong><span>目标 {district.target}吨</span></div>
-                  <div className="district-total"><b>{district.total.toFixed(1)}</b><small>吨</small><em>{district.completion}%</em><i>⌄</i></div>
+                  <div className="district-title-line">
+                    <strong>{district.name}</strong>
+                    <em>完成率：{district.completion}%</em>
+                  </div>
+                  <div className="district-meta-line">
+                    <span>目标 {district.target}吨</span>
+                    <div className="district-total"><b>{district.total.toFixed(1)}</b><small>吨</small><i>⌄</i></div>
+                  </div>
                 </div>
                 <div className="district-bar" aria-label={`${district.name}完成率${district.completion}%`}>
                   <span className="indoor-bar" style={{ width: `${Math.min(indoorShare, 100)}%` }} />
@@ -362,7 +367,6 @@ function ProfitDetails() {
     <section className="detail-panel">
       <div className="detail-summary profit-summary">
         <span>全市净利润测算</span><div><small>¥</small><strong>{currency(PROFIT_TOTAL)}</strong></div>
-        <p>按100元/吨统一测算</p>
       </div>
       <div className="chart-card">
         <div className="chart-title"><strong>各区净利润测算</strong><span>点击行政区查看品类收益</span></div>
@@ -394,7 +398,6 @@ function DriverDetails() {
     <section className="detail-panel">
       <div className="detail-summary driver-summary">
         <span>司机端结算支出</span><div><small>¥</small><strong>{currency(DRIVER_SETTLEMENT / 10000, 2)}</strong><small>万</small></div>
-        <p>40名司机 · 工资中位数 ¥{currency(DRIVER_MEDIAN)}</p>
       </div>
       <div className="driver-table-card">
         <div className="driver-table-head"><span>排名 / 司机</span><span>负责区域</span><span>回收量</span><span>结算金额</span></div>
@@ -422,7 +425,6 @@ function Details() {
   return (
     <main className="page-content details-page">
       <Header compact />
-      <div className="details-heading"><div><span className="section-kicker">数据明细</span><h2>经营数据拆解</h2></div><span className="month-badge">7月</span></div>
       <div className="detail-tabs" role="tablist" aria-label="明细类型">
         <button className={detailView === "recovery" ? "active" : ""} type="button" role="tab" aria-selected={detailView === "recovery"} onClick={() => setDetailView("recovery")}>回收量</button>
         <button className={detailView === "profit" ? "active" : ""} type="button" role="tab" aria-selected={detailView === "profit"} onClick={() => setDetailView("profit")}>净利润测算</button>

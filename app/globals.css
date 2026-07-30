@@ -2163,3 +2163,194 @@ button {
     padding-left: 8px;
   }
 }
+
+/* Text readability and compact detail summaries */
+.eyebrow,
+.section-kicker {
+  font-size: 15px;
+}
+
+.hero-topline p,
+.hero-number > p,
+.gap-label {
+  font-size: 13px;
+}
+
+.progress-ring-inner span {
+  font-size: 12px;
+}
+
+.hero-number span {
+  font-size: 15px;
+}
+
+.structure-current span,
+.material-share-row span {
+  font-size: 13px;
+}
+
+.structure-title strong {
+  font-size: 13px;
+}
+
+.structure-title span,
+.material-share-row small {
+  font-size: 10px;
+}
+
+.plain-module-heading em,
+.driver-metric-main p,
+.driver-income-stats span {
+  font-size: 12px;
+}
+
+.driver-metric-main > span {
+  font-size: 12px;
+}
+
+.overview-table thead th {
+  font-size: 11px;
+}
+
+.overview-table tbody th:first-child {
+  font-size: 12px;
+}
+
+.bottom-navigation b {
+  font-size: 13px;
+}
+
+.details-page .detail-tabs {
+  margin-top: 18px;
+}
+
+.detail-tabs button {
+  font-size: 14px;
+}
+
+.detail-summary {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 20px;
+}
+
+.detail-summary > span {
+  font-size: 15px;
+  font-weight: 650;
+  opacity: 0.88;
+}
+
+.detail-summary > div {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.detail-summary small {
+  font-size: 13px;
+}
+
+.legend-row {
+  font-size: 12px;
+}
+
+.district-top {
+  display: block;
+}
+
+.district-top > .district-title-line,
+.district-top > .district-meta-line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.district-title-line strong {
+  font-size: 15px;
+}
+
+.district-title-line em {
+  color: #2674d3;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.district-meta-line {
+  margin-top: 5px;
+}
+
+.district-meta-line > span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.district-total > i {
+  width: 26px;
+  height: 26px;
+  display: inline-grid;
+  place-items: center;
+  margin-left: 7px;
+  border-radius: 8px;
+  color: #4f7da8;
+  background: #edf5fc;
+  font-size: 18px;
+}
+
+.row-chevron {
+  font-size: 16px;
+}
+
+.district-bottom {
+  font-size: 12px;
+}
+
+.chart-title strong {
+  font-size: 15px;
+}
+
+.chart-title span,
+.method-note p,
+.expand-button {
+  font-size: 12px;
+}
+
+.method-note span,
+.driver-table-head {
+  font-size: 11px;
+}
+
+.profit-name,
+.driver-regions {
+  font-size: 12px;
+}
+
+.category-head {
+  font-size: 11px;
+}
+
+.category-row {
+  font-size: 12px;
+}
+
+@media (max-width: 380px) {
+  .overview-table {
+    font-size: 9px;
+  }
+
+  .overview-table thead th {
+    font-size: 10px;
+  }
+
+  .overview-table tbody th:first-child {
+    font-size: 11px;
+  }
+
+  .district-title-line em {
+    font-size: 11px;
+  }
+}
