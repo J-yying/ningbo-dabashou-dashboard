@@ -14,6 +14,7 @@ const geistMono = Geist_Mono({
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
+  process.env.URL ??
   "https://j-yying.github.io/ningbo-dabashou-dashboard";
 
 export const metadata: Metadata = {
