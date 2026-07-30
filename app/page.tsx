@@ -173,7 +173,6 @@ function MetricCards() {
         <div className="metric-copy">
           <div className="metric-heading">
             <span><i className="metric-icon profit-icon" aria-hidden="true">¥</i>净利润测算</span>
-            <em>近6个月</em>
           </div>
           <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
           <p>按回收量 × 100元/吨测算</p>
@@ -192,7 +191,6 @@ function MetricCards() {
       <article className="metric-card driver-card">
         <div className="metric-heading">
           <span><i className="metric-icon driver-icon" aria-hidden="true">↗</i>司机端结算</span>
-          <em>7月</em>
         </div>
         <div className="driver-metric-main">
           <div>

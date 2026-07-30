@@ -1242,130 +1242,130 @@ button {
 /* Readability pass for mobile leadership review */
 .brand-copy p,
 .period-pill {
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .brand-copy h1 {
-  font-size: 21px;
+  font-size: 20px;
 }
 
 .header-intro span {
-  font-size: 25px;
+  font-size: 24px;
 }
 
 .header-intro p {
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .eyebrow,
 .section-kicker {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .hero-topline p,
 .detail-summary p {
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .status-chip,
 .metric-heading em,
 .driver-metric-main > span,
 .month-badge {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .progress-ring-inner span,
 .recovery-split small {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .hero-number span {
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .hero-number > p,
 .gap-label {
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .recovery-split p,
 .metric-copy > p,
 .driver-metric-main p,
 .driver-income-stats span {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .recovery-split strong {
-  font-size: 20px;
+  font-size: 19px;
 }
 
 .metric-heading span {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .mini-bar-column > span,
 .mini-bar-column > small {
-  font-size: 9px;
+  font-size: 8px;
 }
 
 .driver-income-stats strong {
-  font-size: 20px;
+  font-size: 18px;
 }
 
 .section-heading h2,
 .details-heading h2 {
-  font-size: 21px;
+  font-size: 20px;
 }
 
 .insight-rank {
-  font-size: 13px;
-}
-
-.insight-item strong {
-  font-size: 15px;
-}
-
-.insight-item p {
   font-size: 12px;
 }
 
+.insight-item strong {
+  font-size: 14px;
+}
+
+.insight-item p {
+  font-size: 11px;
+}
+
 .detail-tabs button {
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .detail-summary > span,
 .detail-summary small {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .legend-row,
 .district-top > div:first-child span,
 .district-bottom {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .district-top > div:first-child strong {
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .district-total b {
-  font-size: 20px;
+  font-size: 19px;
 }
 
 .district-total small,
 .district-total em {
-  font-size: 11px;
+  font-size: 10px;
 }
 
 .chart-title strong {
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .chart-title span,
 .leader-label,
 .method-note span,
 .driver-table-head {
-  font-size: 11px;
+  font-size: 10px;
 }
 
 .profit-name,
@@ -1375,29 +1375,29 @@ button {
 .driver-ton,
 .driver-income,
 .expand-button {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .driver-ton small {
-  font-size: 10px;
+  font-size: 9px;
 }
 
 .bottom-navigation b {
-  font-size: 12px;
+  font-size: 11px;
 }
 
 /* Compact layout: larger type with less vertical travel */
 .page-content {
-  padding-bottom: calc(86px + env(safe-area-inset-bottom));
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
 }
 
 .dashboard-header {
-  padding-top: calc(14px + env(safe-area-inset-top));
-  padding-bottom: 35px;
+  padding-top: calc(16px + env(safe-area-inset-top));
+  padding-bottom: 40px;
 }
 
 .dashboard-header.is-compact {
-  padding-bottom: 18px;
+  padding-bottom: 21px;
 }
 
 .brand-row {
@@ -1405,17 +1405,17 @@ button {
 }
 
 .brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 11px;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
 }
 
 .period-pill {
-  padding: 5px 8px;
+  padding: 6px 9px;
 }
 
 .header-intro {
-  margin-top: 18px;
+  margin-top: 25px;
 }
 
 .header-intro span {
@@ -1423,24 +1423,24 @@ button {
 }
 
 .recovery-hero {
-  margin-top: -20px;
-  padding: 14px;
-  border-radius: 20px;
+  margin-top: -22px;
+  padding: 16px;
+  border-radius: 21px;
 }
 
 .status-chip {
-  padding: 5px 8px;
+  padding: 6px 9px;
 }
 
 .hero-main {
-  gap: clamp(14px, 5vw, 24px);
-  padding: 10px 0 12px;
+  gap: clamp(16px, 6vw, 30px);
+  padding: 12px 1px 15px;
 }
 
 .progress-ring {
-  width: 116px;
-  height: 116px;
-  flex-basis: 116px;
+  width: 124px;
+  height: 124px;
+  flex-basis: 124px;
 }
 
 .progress-ring::before {
@@ -1448,24 +1448,24 @@ button {
 }
 
 .progress-ring-inner {
-  width: 90px;
-  height: 90px;
+  width: 98px;
+  height: 98px;
 }
 
 .progress-ring-inner strong {
-  font-size: 24px;
+  font-size: 25px;
 }
 
 .hero-number > p {
-  margin: 4px 0 6px;
+  margin: 6px 0 8px;
 }
 
 .gap-label {
-  padding-top: 6px;
+  padding-top: 8px;
 }
 
 .recovery-split {
-  padding: 9px 8px 0;
+  padding: 11px 10px 1px;
 }
 
 .recovery-split > div:not(.split-divider) {
@@ -1473,50 +1473,50 @@ button {
 }
 
 .recovery-split p {
-  margin-bottom: 2px;
+  margin-bottom: 3px;
 }
 
 .split-divider {
-  height: 32px;
+  height: 34px;
 }
 
 .metric-grid {
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.metric-card {
-  padding: 12px;
-  border-radius: 17px;
-}
-
-.profit-card {
-  gap: 8px;
-}
-
-.metric-copy > strong {
+  gap: 10px;
   margin-top: 10px;
 }
 
+.metric-card {
+  padding: 14px;
+  border-radius: 18px;
+}
+
+.profit-card {
+  gap: 10px;
+}
+
+.metric-copy > strong {
+  margin-top: 13px;
+}
+
 .metric-copy > p {
-  margin-top: 5px;
+  margin-top: 7px;
 }
 
 .mini-profit-chart {
-  height: 70px;
+  height: 76px;
 }
 
 .driver-metric-main {
-  margin: 10px 0 8px;
+  margin: 12px 0 10px;
 }
 
 .driver-income-stats {
-  gap: 7px;
-  padding-top: 8px;
+  gap: 8px;
+  padding-top: 10px;
 }
 
 .driver-income-stats > div {
-  padding: 8px 10px;
+  padding: 9px 10px;
 }
 
 .driver-income-stats span {
@@ -1524,13 +1524,13 @@ button {
 }
 
 .insight-card {
-  margin-top: 8px;
-  padding: 14px;
-  border-radius: 17px;
+  margin-top: 10px;
+  padding: 16px;
+  border-radius: 19px;
 }
 
 .section-heading {
-  margin-bottom: 8px;
+  margin-bottom: 11px;
 }
 
 .spark-mark {
@@ -1539,12 +1539,12 @@ button {
 }
 
 .insight-item {
-  gap: 10px;
-  padding: 8px 0;
+  gap: 11px;
+  padding: 10px 0;
 }
 
 .details-heading {
-  margin: 14px 2px 10px;
+  margin: 17px 2px 12px;
 }
 
 .month-badge {
@@ -1552,35 +1552,35 @@ button {
 }
 
 .detail-tabs {
-  margin-bottom: 8px;
+  margin-bottom: 11px;
 }
 
 .detail-tabs button {
-  min-height: 34px;
-  padding: 6px 4px;
+  min-height: 36px;
+  padding: 7px 5px;
 }
 
 .detail-summary {
-  min-height: 106px;
-  padding: 16px;
-  border-radius: 17px;
+  min-height: 116px;
+  padding: 18px;
+  border-radius: 19px;
 }
 
 .detail-summary > div {
-  margin: 6px 0 5px;
+  margin: 8px 0 6px;
 }
 
 .legend-row {
-  padding: 10px 4px 6px;
+  padding: 12px 4px 8px;
 }
 
 .district-list {
-  gap: 7px;
+  gap: 8px;
 }
 
 .district-card {
-  padding: 12px;
-  border-radius: 14px;
+  padding: 14px;
+  border-radius: 15px;
 }
 
 .district-top > div:first-child {
@@ -1588,54 +1588,54 @@ button {
 }
 
 .district-bar {
-  margin: 9px 0 6px;
+  margin: 11px 0 8px;
 }
 
 .chart-card,
 .driver-table-card {
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
 .chart-card {
-  padding: 14px;
+  padding: 16px;
 }
 
 .chart-title {
-  margin-bottom: 12px;
+  margin-bottom: 15px;
 }
 
 .profit-chart {
-  gap: 12px;
+  gap: 14px;
 }
 
 .method-note {
-  margin-top: 8px;
-  padding: 10px 12px;
+  margin-top: 10px;
+  padding: 11px 13px;
 }
 
 .driver-table-head {
-  padding: 9px 12px;
+  padding: 11px 13px;
 }
 
 .driver-list {
-  padding: 0 12px;
+  padding: 0 13px;
 }
 
 .driver-row {
-  min-height: 48px;
+  min-height: 53px;
 }
 
 .expand-button {
-  padding: 10px;
+  padding: 11px;
 }
 
 .bottom-navigation {
-  height: calc(60px + env(safe-area-inset-bottom));
-  padding: 5px 22px env(safe-area-inset-bottom);
-  bottom: 6px;
-  border-radius: 19px;
+  height: calc(64px + env(safe-area-inset-bottom));
+  padding: 6px 22px env(safe-area-inset-bottom);
+  bottom: 8px;
+  border-radius: 20px;
 }
 
 .bottom-navigation button {
-  gap: 3px;
+  gap: 4px;
 }
