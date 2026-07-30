@@ -14,14 +14,14 @@ const geistMono = Geist_Mono({
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
-  "https://ningbo-dabashou-dashboard.eldredkautzerkcx.chatgpt.site";
+  "https://j-yying.github.io/ningbo-dabashou-dashboard";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "宁波搭把手｜经营驾驶舱",
+  title: "宁波搭把手｜可回收物回收驾驶舱",
   description: "宁波搭把手回收业务移动端经营数据看板",
   openGraph: {
-    title: "宁波搭把手｜经营驾驶舱",
+    title: "宁波搭把手｜可回收物回收驾驶舱",
     description: "宁波搭把手回收业务移动端经营数据看板",
     type: "website",
     images: [
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
         url: `${siteUrl}/og.png`,
         width: 800,
         height: 450,
-        alt: "宁波搭把手经营驾驶舱",
+        alt: "宁波搭把手可回收物回收驾驶舱",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "宁波搭把手｜经营驾驶舱",
+    title: "宁波搭把手｜可回收物回收驾驶舱",
     description: "宁波搭把手回收业务移动端经营数据看板",
     images: [`${siteUrl}/og.png`],
   },
