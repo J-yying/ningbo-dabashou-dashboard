@@ -182,7 +182,7 @@ function MetricCards() {
           {PROFIT_HISTORY.map((item) => (
             <div className="mini-bar-column" key={item.month}>
               <span>{item.value.toFixed(1)}</span>
-              <i style={{ height: `${(item.value / 9.56) * 52}px` }} />
+              <i style={{ height: `${(item.value / 9.56) * 44}px` }} />
               <small>{item.month}</small>
             </div>
           ))}
