@@ -1869,20 +1869,12 @@ button {
   padding: 0 16px 12px;
 }
 
-.overview-module-heading em {
-  padding: 4px 7px;
-  color: #6e8295;
-  background: #f1f6fa;
-}
-
-.performance-icon {
-  color: #2477df;
-  background: #dceeff;
-}
-
-.sites-icon {
-  color: #16877d;
-  background: #dff7f2;
+.plain-module-heading em {
+  padding: 0;
+  color: #8295a7;
+  background: transparent;
+  font-size: 10px;
+  letter-spacing: 0.06em;
 }
 
 .table-scroll {

@@ -181,9 +181,7 @@ function RecoveryHero() {
     <section className="recovery-hero" aria-label="回收量指标">
       <div className="hero-topline">
         <div>
-          <div className="metric-heading recovery-heading">
-            <span><i className="metric-icon recovery-icon" aria-hidden="true">↻</i>回收量指标</span>
-          </div>
+          <span className="eyebrow">回收量指标</span>
           <p>本月累计完成</p>
         </div>
       </div>
@@ -211,9 +209,7 @@ function MetricCards() {
     <section className="metric-grid" aria-label="经营核心指标">
       <article className="metric-card profit-card">
         <div className="metric-copy">
-          <div className="metric-heading">
-            <span><i className="metric-icon profit-icon" aria-hidden="true">¥</i>净利润测算</span>
-          </div>
+          <div className="metric-heading plain-module-heading"><span className="eyebrow">净利润测算</span></div>
           <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
         </div>
         <div className="mini-profit-chart" aria-label="净利润测算趋势">
@@ -227,7 +223,7 @@ function MetricCards() {
         </div>
       </article>
       <article className="metric-card driver-card">
-        <div className="metric-heading"><span><i className="metric-icon driver-icon" aria-hidden="true">↗</i>司机端结算</span></div>
+        <div className="metric-heading plain-module-heading"><span className="eyebrow">司机端结算</span></div>
         <div className="driver-metric-main">
           <div><p>公司结算支出</p><strong><small>¥</small>{currency(DRIVER_SETTLEMENT / 10000, 2)}<i>万</i></strong></div>
           <span>40名司机</span>
@@ -250,11 +246,8 @@ function OverviewTable({
   return (
     <section className="overview-table-card">
       <div className="overview-table-title">
-        <div className="metric-heading overview-module-heading">
-          <span>
-            <i className={`metric-icon ${type === "performance" ? "performance-icon" : "sites-icon"}`} aria-hidden="true">▦</i>
-            区域概览
-          </span>
+        <div className="metric-heading plain-module-heading">
+          <span className="eyebrow">区域概览</span>
           <em>{type === "performance" ? "经营表现" : "点位运营"}</em>
         </div>
       </div>
