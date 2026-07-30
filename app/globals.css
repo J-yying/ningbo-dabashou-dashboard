@@ -360,7 +360,7 @@ button {
 
 .metric-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 11px;
   margin-top: 13px;
 }
@@ -387,6 +387,10 @@ button {
 }
 
 .profit-card {
+  display: grid;
+  grid-template-columns: minmax(118px, 0.82fr) minmax(150px, 1.18fr);
+  align-items: end;
+  gap: 12px;
   background: linear-gradient(145deg, #ffffff, #edf6ff);
 }
 
@@ -395,13 +399,14 @@ button {
 }
 
 .metric-icon {
-  width: 30px;
-  height: 30px;
-  display: grid;
+  width: 26px;
+  height: 26px;
+  display: inline-grid;
   place-items: center;
-  margin-bottom: 12px;
+  margin-right: 7px;
   border-radius: 10px;
-  font-size: 15px;
+  font-size: 12px;
+  font-style: normal;
   font-weight: 800;
 }
 
@@ -423,6 +428,8 @@ button {
 }
 
 .metric-heading span {
+  display: flex;
+  align-items: center;
   font-size: 11px;
   font-weight: 700;
   white-space: nowrap;
@@ -437,32 +444,132 @@ button {
   font-style: normal;
 }
 
-.metric-card > strong {
+.metric-copy > strong {
   display: block;
-  margin-top: 10px;
+  margin-top: 16px;
   font-size: clamp(22px, 6.8vw, 30px);
   letter-spacing: -0.04em;
   white-space: nowrap;
 }
 
-.metric-card > strong small {
+.metric-copy > strong small,
+.driver-metric-main strong small {
   margin-right: 2px;
   color: #6a85a0;
   font-size: 13px;
 }
 
-.metric-card > strong i {
+.driver-metric-main strong i {
   margin-left: 3px;
   font-size: 11px;
   font-style: normal;
   font-weight: 600;
 }
 
-.metric-card > p {
+.metric-copy > p {
   margin: 8px 0 0;
   color: var(--muted);
   font-size: 8px;
   line-height: 1.45;
+}
+
+.mini-profit-chart {
+  height: 82px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 0 2px;
+  border-bottom: 1px solid #dbe8f3;
+}
+
+.mini-bar-column {
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.mini-bar-column > span {
+  margin-bottom: 3px;
+  color: #7890a6;
+  font-size: 6px;
+}
+
+.mini-bar-column > i {
+  width: min(16px, 76%);
+  min-height: 6px;
+  border-radius: 4px 4px 1px 1px;
+  background: linear-gradient(180deg, #55b8ef, #3478df);
+  box-shadow: 0 4px 8px rgba(52, 120, 223, 0.13);
+}
+
+.mini-bar-column:last-child > i {
+  background: linear-gradient(180deg, #35d0c2, #258bd0);
+}
+
+.mini-bar-column > small {
+  margin: 4px 0 -12px;
+  color: #7d92a5;
+  font-size: 6px;
+}
+
+.driver-metric-main {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 15px 0 13px;
+}
+
+.driver-metric-main p {
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.driver-metric-main strong {
+  font-size: clamp(25px, 7.5vw, 34px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.driver-metric-main > span {
+  margin-bottom: 2px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  color: #188c82;
+  background: #dcf7f2;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.driver-income-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #dceeea;
+}
+
+.driver-income-stats > div {
+  padding: 10px 11px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.driver-income-stats span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.driver-income-stats strong {
+  color: #237b76;
+  font-size: 16px;
 }
 
 .insight-card {
@@ -1148,6 +1255,15 @@ button {
 
   .metric-card {
     padding: 13px;
+  }
+
+  .profit-card {
+    grid-template-columns: 112px 1fr;
+    gap: 8px;
+  }
+
+  .mini-profit-chart {
+    gap: 2px;
   }
 }
 

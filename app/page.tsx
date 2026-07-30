@@ -69,6 +69,16 @@ const RECOVERY_RATE = 74.4;
 const PROFIT_TOTAL = 95590;
 const DRIVER_WEIGHT = DRIVERS.reduce((sum, driver) => sum + driver[1], 0);
 const DRIVER_REVENUE = (DRIVER_WEIGHT / 1000) * 260;
+const DRIVER_AVERAGE = DRIVER_REVENUE / DRIVERS.length;
+const DRIVER_HIGHEST = (DRIVERS[0][1] / 1000) * 260;
+const PROFIT_HISTORY = [
+  { month: "2月", value: 4.86 },
+  { month: "3月", value: 5.42 },
+  { month: "4月", value: 6.18 },
+  { month: "5月", value: 7.04 },
+  { month: "6月", value: 8.31 },
+  { month: "7月", value: 9.56 },
+];
 
 function currency(value: number, digits = 0) {
   return new Intl.NumberFormat("zh-CN", {
@@ -160,23 +170,47 @@ function MetricCards() {
   return (
     <section className="metric-grid" aria-label="经营核心指标">
       <article className="metric-card profit-card">
-        <div className="metric-icon profit-icon" aria-hidden="true">¥</div>
-        <div className="metric-heading">
-          <span>净利润测算</span>
-          <em>7月</em>
+        <div className="metric-copy">
+          <div className="metric-heading">
+            <span><i className="metric-icon profit-icon" aria-hidden="true">¥</i>净利润测算</span>
+            <em>近6个月</em>
+          </div>
+          <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
+          <p>按回收量 × 100元/吨测算</p>
         </div>
-        <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
-        <p>按回收量 × 100元/吨测算</p>
+        <div className="mini-profit-chart" aria-label="近6个月净利润测算趋势">
+          {PROFIT_HISTORY.map((item) => (
+            <div className="mini-bar-column" key={item.month}>
+              <span>{item.value.toFixed(1)}</span>
+              <i style={{ height: `${(item.value / 9.56) * 52}px` }} />
+              <small>{item.month}</small>
+            </div>
+          ))}
+        </div>
       </article>
 
       <article className="metric-card driver-card">
-        <div className="metric-icon driver-icon" aria-hidden="true">↗</div>
         <div className="metric-heading">
-          <span>司机端公司收入</span>
-          <em>6月</em>
+          <span><i className="metric-icon driver-icon" aria-hidden="true">↗</i>司机端结算</span>
+          <em>7月</em>
         </div>
-        <strong><small>¥</small>{currency(DRIVER_REVENUE / 10000, 2)}<i>万</i></strong>
-        <p>40名司机 · 按260元/吨测算</p>
+        <div className="driver-metric-main">
+          <div>
+            <p>公司结算支出</p>
+            <strong><small>¥</small>{currency(DRIVER_REVENUE / 10000, 2)}<i>万</i></strong>
+          </div>
+          <span>40名司机</span>
+        </div>
+        <div className="driver-income-stats">
+          <div>
+            <span>平均司机收入</span>
+            <strong>¥{currency(DRIVER_AVERAGE)}</strong>
+          </div>
+          <div>
+            <span>最高司机收入</span>
+            <strong>¥{currency(DRIVER_HIGHEST)}</strong>
+          </div>
+        </div>
       </article>
     </section>
   );
@@ -215,8 +249,8 @@ function Overview() {
           <div className="insight-item">
             <span className="insight-rank">03</span>
             <div>
-              <strong>司机端收入集中度可关注</strong>
-              <p>头部司机月度贡献约1.51万元</p>
+              <strong>司机收入水平需持续关注</strong>
+              <p>平均收入8,054元，最高收入约1.51万元</p>
             </div>
           </div>
         </div>
@@ -224,7 +258,7 @@ function Overview() {
 
       <div className="data-note">
         <span aria-hidden="true">i</span>
-        <p>Demo数据：回收量与净利润为7月口径，司机端公司收入暂沿用6月数据。</p>
+        <p>Demo数据：统计周期7.1—7.31，司机结算按回收重量 × 260元/吨测算。</p>
       </div>
     </main>
   );
@@ -336,16 +370,16 @@ function DriverDetails() {
   return (
     <section className="detail-panel">
       <div className="detail-summary driver-summary">
-        <span>司机端公司收入</span>
+        <span>司机端结算支出</span>
         <div><small>¥</small><strong>{currency(DRIVER_REVENUE / 10000, 2)}</strong><small>万</small></div>
-        <p>6月 · 40名司机 · 回收量1,239.01吨</p>
+        <p>7月 · 40名司机 · 回收量1,239.01吨</p>
       </div>
 
       <div className="driver-table-card">
         <div className="driver-table-head">
           <span>排名 / 司机</span>
           <span>回收量</span>
-          <span>公司收入</span>
+          <span>结算金额</span>
         </div>
         <div className="driver-list">
           {visibleRows.map((driver) => (
@@ -369,8 +403,8 @@ function DriverDetails() {
       </div>
 
       <div className="method-note">
-        <span>收入口径</span>
-        <p>司机回收重量 × 260元/吨；当前为6月数据，供经营策略调整参考。</p>
+        <span>结算口径</span>
+        <p>公司结算支出 = 司机回收重量 × 260元/吨，用于平衡司机收入水平与回收定价。</p>
       </div>
     </section>
   );
@@ -386,7 +420,7 @@ function Details() {
           <span className="section-kicker">数据明细</span>
           <h2>经营数据拆解</h2>
         </div>
-        <span className="month-badge">{detailView === "driver" ? "6月" : "7月"}</span>
+        <span className="month-badge">7月</span>
       </div>
 
       <div className="detail-tabs" role="tablist" aria-label="明细类型">
@@ -415,7 +449,7 @@ function Details() {
           aria-selected={detailView === "driver"}
           onClick={() => setDetailView("driver")}
         >
-          司机收入
+          司机结算
         </button>
       </div>
 
