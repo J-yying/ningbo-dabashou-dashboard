@@ -180,7 +180,12 @@ function RecoveryHero() {
   return (
     <section className="recovery-hero" aria-label="回收量指标">
       <div className="hero-topline">
-        <div><span className="eyebrow">回收量指标</span><p>本月累计完成</p></div>
+        <div>
+          <div className="metric-heading recovery-heading">
+            <span><i className="metric-icon recovery-icon" aria-hidden="true">↻</i>回收量指标</span>
+          </div>
+          <p>本月累计完成</p>
+        </div>
       </div>
       <div className="hero-main">
         <div
@@ -208,9 +213,8 @@ function MetricCards() {
         <div className="metric-copy">
           <div className="metric-heading">
             <span><i className="metric-icon profit-icon" aria-hidden="true">¥</i>净利润测算</span>
-            <em className="metric-unit">单位：万元</em>
           </div>
-          <strong><small>¥</small>{currency(PROFIT_TOTAL / 10000, 2)}</strong>
+          <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
         </div>
         <div className="mini-profit-chart" aria-label="净利润测算趋势">
           {PROFIT_HISTORY.map((item) => (
@@ -239,21 +243,19 @@ function MetricCards() {
 }
 
 function OverviewTable({
-  title,
   type,
 }: {
-  title: string;
   type: "performance" | "sites";
 }) {
   return (
     <section className="overview-table-card">
       <div className="overview-table-title">
-        <span className="section-kicker">区域概览</span>
-        <div className="overview-table-heading-line">
-          <i className={`overview-table-icon ${type === "performance" ? "performance-icon" : "sites-icon"}`} aria-hidden="true">
-            {type === "performance" ? "区" : "点"}
-          </i>
-          <h2>{title}</h2>
+        <div className="metric-heading overview-module-heading">
+          <span>
+            <i className={`metric-icon ${type === "performance" ? "performance-icon" : "sites-icon"}`} aria-hidden="true">▦</i>
+            区域概览
+          </span>
+          <em>{type === "performance" ? "经营表现" : "点位运营"}</em>
         </div>
       </div>
       <div className="table-scroll">
@@ -299,8 +301,8 @@ function Overview() {
       <Header />
       <RecoveryHero />
       <MetricCards />
-      <OverviewTable title="区域经营表现" type="performance" />
-      <OverviewTable title="区域点位运营" type="sites" />
+      <OverviewTable type="performance" />
+      <OverviewTable type="sites" />
     </main>
   );
 }

@@ -415,6 +415,11 @@ button {
   background: #dceeff;
 }
 
+.recovery-icon {
+  color: #2477df;
+  background: #dceeff;
+}
+
 .driver-icon {
   color: #188c82;
   background: #d9f6f1;
@@ -1837,13 +1842,6 @@ button {
   grid-template-columns: repeat(3, 1fr);
 }
 
-.profit-card .metric-unit {
-  position: absolute;
-  z-index: 2;
-  top: 14px;
-  right: 14px;
-}
-
 .driver-income-stats > div {
   min-width: 0;
   padding: 9px 8px;
@@ -1871,28 +1869,10 @@ button {
   padding: 0 16px 12px;
 }
 
-.overview-table-heading-line {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 5px;
-}
-
-.overview-table-title h2 {
-  margin: 0;
-  font-size: 17px;
-}
-
-.overview-table-icon {
-  width: 27px;
-  height: 27px;
-  flex: 0 0 27px;
-  display: grid;
-  place-items: center;
-  border-radius: 9px;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 800;
+.overview-module-heading em {
+  padding: 4px 7px;
+  color: #6e8295;
+  background: #f1f6fa;
 }
 
 .performance-icon {
