@@ -15,13 +15,13 @@ function categoryWeights(total: number, shares: readonly number[]) {
 }
 
 const DISTRICTS = [
-  { name: "鄞州区", shortName: "鄞州", indoor: 219.1, outdoor: 31.5, target: 350, sites: 126, active: 91.3, indoorActive: 94.8, outdoorActive: 83.6, shares: [0.46, 0.08, 0.09, 0.2, 0.11, 0.06] },
-  { name: "海曙区", shortName: "海曙", indoor: 65.4, outdoor: 107.4, target: 250, sites: 98, active: 86.7, indoorActive: 89.4, outdoorActive: 82.3, shares: [0.42, 0.11, 0.1, 0.19, 0.12, 0.06] },
-  { name: "江北区", shortName: "江北", indoor: 59.9, outdoor: 57.0, target: 160, sites: 72, active: 84.5, indoorActive: 88.1, outdoorActive: 80.2, shares: [0.44, 0.09, 0.08, 0.21, 0.13, 0.05] },
-  { name: "镇海区", shortName: "镇海", indoor: 101.7, outdoor: 0.5, target: 130, sites: 61, active: 88.2, indoorActive: 91.7, outdoorActive: 79.4, shares: [0.48, 0.07, 0.08, 0.2, 0.1, 0.07] },
-  { name: "北仑区", shortName: "北仑", indoor: 56.8, outdoor: 225.3, target: 330, sites: 112, active: 93.6, indoorActive: 90.4, outdoorActive: 96.8, shares: [0.45, 0.08, 0.07, 0.22, 0.12, 0.06] },
-  { name: "高新区", shortName: "高新", indoor: 29.1, outdoor: 2.2, target: 50, sites: 34, active: 79.4, indoorActive: 83.3, outdoorActive: 72.7, shares: [0.39, 0.1, 0.09, 0.23, 0.13, 0.06] },
-  { name: "奉化区", shortName: "奉化", indoor: 0, outdoor: 0, target: 15, sites: 18, active: 0, indoorActive: 0, outdoorActive: 0, shares: [0, 0, 0, 0, 0, 0] },
+  { name: "鄞州区", shortName: "鄞州", indoor: 219.1, outdoor: 31.5, target: 350, sites: 942, active: 91.3, indoorActive: 94.8, outdoorActive: 83.6, shares: [0.46, 0.08, 0.09, 0.2, 0.11, 0.06] },
+  { name: "海曙区", shortName: "海曙", indoor: 65.4, outdoor: 107.4, target: 250, sites: 520, active: 86.7, indoorActive: 89.4, outdoorActive: 82.3, shares: [0.42, 0.11, 0.1, 0.19, 0.12, 0.06] },
+  { name: "江北区", shortName: "江北", indoor: 59.9, outdoor: 57.0, target: 160, sites: 223, active: 84.5, indoorActive: 88.1, outdoorActive: 80.2, shares: [0.44, 0.09, 0.08, 0.21, 0.13, 0.05] },
+  { name: "镇海区", shortName: "镇海", indoor: 101.7, outdoor: 0.5, target: 130, sites: 215, active: 88.2, indoorActive: 91.7, outdoorActive: 79.4, shares: [0.48, 0.07, 0.08, 0.2, 0.1, 0.07] },
+  { name: "北仑区", shortName: "北仑", indoor: 56.8, outdoor: 225.3, target: 330, sites: 528, active: 93.6, indoorActive: 90.4, outdoorActive: 96.8, shares: [0.45, 0.08, 0.07, 0.22, 0.12, 0.06] },
+  { name: "高新区", shortName: "高新", indoor: 29.1, outdoor: 2.2, target: 50, sites: 144, active: 79.4, indoorActive: 83.3, outdoorActive: 72.7, shares: [0.39, 0.1, 0.09, 0.23, 0.13, 0.06] },
+  { name: "奉化区", shortName: "奉化", indoor: 0, outdoor: 0, target: 15, sites: 140, active: 0, indoorActive: 0, outdoorActive: 0, shares: [0, 0, 0, 0, 0, 0] },
 ].map((item) => {
   const total = Number((item.indoor + item.outdoor).toFixed(1));
   return {
@@ -128,20 +128,10 @@ function driverMedianByDistrict(district: string) {
 function Header({ compact = false }: { compact?: boolean }) {
   return (
     <header className={`dashboard-header ${compact ? "is-compact" : ""}`}>
-      <div className="brand-row">
-        <div className="brand-mark" aria-hidden="true">搭</div>
-        <div className="brand-copy">
-          <p>宁波搭把手</p>
-          <h1>可回收物回收驾驶舱</h1>
-        </div>
-        <div className="period-pill"><span className="period-dot" />7.1—7.31</div>
+      <div className="header-intro header-intro-solo">
+        <span>2026年7月经营概览</span>
+        <p>让每一份回收都更有价值</p>
       </div>
-      {!compact && (
-        <div className="header-intro">
-          <span>2026年7月经营概览</span>
-          <p>让每一份回收都更有价值</p>
-        </div>
-      )}
     </header>
   );
 }
@@ -178,6 +168,10 @@ function RecoveryStructure() {
           ))}
         </div>
       </div>
+      <div className="material-share-row">
+        <div><span>废纸占比</span><strong>{PAPER_SHARE.toFixed(1)}%</strong></div>
+        <div><span>塑料占比</span><strong>{PLASTIC_SHARE.toFixed(1)}%</strong><small>含饮料瓶</small></div>
+      </div>
     </div>
   );
 }
@@ -187,7 +181,6 @@ function RecoveryHero() {
     <section className="recovery-hero" aria-label="回收量指标">
       <div className="hero-topline">
         <div><span className="eyebrow">回收量指标</span><p>本月累计完成</p></div>
-        <span className="status-chip">稳步推进</span>
       </div>
       <div className="hero-main">
         <div
@@ -203,10 +196,6 @@ function RecoveryHero() {
           <div className="gap-label">距目标还差 <b>{currency(RECOVERY_TARGET - RECOVERY_TOTAL, 1)}</b> 吨</div>
         </div>
       </div>
-      <div className="material-share-row">
-        <div><span>废纸占比</span><strong>{PAPER_SHARE.toFixed(1)}%</strong></div>
-        <div><span>塑料占比</span><strong>{PLASTIC_SHARE.toFixed(1)}%</strong><small>含饮料瓶</small></div>
-      </div>
       <RecoveryStructure />
     </section>
   );
@@ -219,7 +208,6 @@ function MetricCards() {
         <div className="metric-copy">
           <div className="metric-heading"><span><i className="metric-icon profit-icon" aria-hidden="true">¥</i>净利润测算</span></div>
           <strong><small>¥</small>{currency(PROFIT_TOTAL)}</strong>
-          <p>按回收量 × 100元/吨测算</p>
         </div>
         <div className="mini-profit-chart" aria-label="净利润测算趋势">
           {PROFIT_HISTORY.map((item) => (

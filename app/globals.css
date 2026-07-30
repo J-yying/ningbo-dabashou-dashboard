@@ -1400,6 +1400,27 @@ button {
   padding-bottom: 21px;
 }
 
+.header-intro.header-intro-solo {
+  margin-top: 0;
+}
+
+.header-intro.header-intro-solo span {
+  margin-bottom: 6px;
+  font-size: 27px;
+}
+
+.header-intro.header-intro-solo p {
+  font-size: 14px;
+}
+
+.dashboard-header.is-compact .header-intro-solo span {
+  font-size: 22px;
+}
+
+.dashboard-header.is-compact .header-intro-solo p {
+  font-size: 12px;
+}
+
 .brand-row {
   gap: 8px;
 }
@@ -1651,10 +1672,11 @@ button {
 }
 
 .material-share-row {
+  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
-  padding-top: 12px;
+  padding-top: 10px;
   border-top: 1px solid var(--line);
 }
 
@@ -1691,6 +1713,10 @@ button {
   padding: 12px;
   border-radius: 15px;
   background: linear-gradient(145deg, #f7fbff, #edf7ff);
+}
+
+.hero-main {
+  gap: clamp(32px, 10vw, 48px);
 }
 
 .structure-current {
@@ -2076,6 +2102,10 @@ button {
   .period-pill {
     padding: 5px 7px;
     font-size: 10px;
+  }
+
+  .hero-main {
+    gap: 25px;
   }
 
   .structure-panel {
