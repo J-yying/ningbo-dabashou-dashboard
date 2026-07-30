@@ -637,38 +637,6 @@ button {
   line-height: 1.45;
 }
 
-.data-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  margin-top: 12px;
-  padding: 12px 14px;
-  border: 1px solid #d8e9f7;
-  border-radius: 13px;
-  background: #eaf5fe;
-  color: #617f9a;
-}
-
-.data-note > span {
-  width: 16px;
-  height: 16px;
-  flex: 0 0 16px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: #fff;
-  background: #75aee0;
-  font-family: serif;
-  font-size: 10px;
-  font-weight: 700;
-}
-
-.data-note p {
-  margin: 0;
-  font-size: 9px;
-  line-height: 1.55;
-}
-
 .details-page {
   padding-top: 0;
 }
@@ -1083,13 +1051,6 @@ button {
   white-space: nowrap;
 }
 
-.driver-person small {
-  display: block;
-  margin-top: 3px;
-  color: #9aabba;
-  font-size: 6px;
-}
-
 .driver-ton {
   text-align: right;
   color: #597188;
@@ -1276,4 +1237,151 @@ button {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Readability pass for mobile leadership review */
+.brand-copy p,
+.period-pill {
+  font-size: 12px;
+}
+
+.brand-copy h1 {
+  font-size: 20px;
+}
+
+.header-intro span {
+  font-size: 24px;
+}
+
+.header-intro p {
+  font-size: 14px;
+}
+
+.eyebrow,
+.section-kicker {
+  font-size: 13px;
+}
+
+.hero-topline p,
+.detail-summary p {
+  font-size: 12px;
+}
+
+.status-chip,
+.metric-heading em,
+.driver-metric-main > span,
+.month-badge {
+  font-size: 11px;
+}
+
+.progress-ring-inner span,
+.recovery-split small {
+  font-size: 11px;
+}
+
+.hero-number span {
+  font-size: 14px;
+}
+
+.hero-number > p,
+.gap-label {
+  font-size: 12px;
+}
+
+.recovery-split p,
+.metric-copy > p,
+.driver-metric-main p,
+.driver-income-stats span {
+  font-size: 11px;
+}
+
+.recovery-split strong {
+  font-size: 19px;
+}
+
+.metric-heading span {
+  font-size: 13px;
+}
+
+.mini-bar-column > span,
+.mini-bar-column > small {
+  font-size: 8px;
+}
+
+.driver-income-stats strong {
+  font-size: 18px;
+}
+
+.section-heading h2,
+.details-heading h2 {
+  font-size: 20px;
+}
+
+.insight-rank {
+  font-size: 12px;
+}
+
+.insight-item strong {
+  font-size: 14px;
+}
+
+.insight-item p {
+  font-size: 11px;
+}
+
+.detail-tabs button {
+  font-size: 12px;
+}
+
+.detail-summary > span,
+.detail-summary small {
+  font-size: 13px;
+}
+
+.legend-row,
+.district-top > div:first-child span,
+.district-bottom {
+  font-size: 11px;
+}
+
+.district-top > div:first-child strong {
+  font-size: 14px;
+}
+
+.district-total b {
+  font-size: 19px;
+}
+
+.district-total small,
+.district-total em {
+  font-size: 10px;
+}
+
+.chart-title strong {
+  font-size: 14px;
+}
+
+.chart-title span,
+.leader-label,
+.method-note span,
+.driver-table-head {
+  font-size: 10px;
+}
+
+.profit-name,
+.profit-row > strong,
+.method-note p,
+.driver-person strong,
+.driver-ton,
+.driver-income,
+.expand-button {
+  font-size: 11px;
+}
+
+.driver-ton small {
+  font-size: 9px;
+}
+
+.bottom-navigation b {
+  font-size: 11px;
 }

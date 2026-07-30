@@ -256,10 +256,6 @@ function Overview() {
         </div>
       </section>
 
-      <div className="data-note">
-        <span aria-hidden="true">i</span>
-        <p>Demo数据：统计周期7.1—7.31，司机结算按回收重量 × 260元/吨测算。</p>
-      </div>
     </main>
   );
 }
@@ -388,7 +384,6 @@ function DriverDetails() {
                 <span className={`rank-badge rank-${driver.rank}`}>{driver.rank}</span>
                 <div>
                   <strong>{maskPhone(driver.phone)}</strong>
-                  <small>司机编号 · {String(driver.rank).padStart(2, "0")}</small>
                 </div>
               </div>
               <span className="driver-ton">{driver.ton.toFixed(2)}<small>吨</small></span>

@@ -13,8 +13,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ningbo-dabashou-dashboard.eldredkautzerkcx.chatgpt.site"),
   title: "宁波搭把手｜经营驾驶舱",
   description: "宁波搭把手回收业务移动端经营数据看板",
+  openGraph: {
+    title: "宁波搭把手｜经营驾驶舱",
+    description: "宁波搭把手回收业务移动端经营数据看板",
+    type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 800,
+        height: 450,
+        alt: "宁波搭把手经营驾驶舱",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "宁波搭把手｜经营驾驶舱",
+    description: "宁波搭把手回收业务移动端经营数据看板",
+    images: ["/og.png"],
+  },
 };
 
 export default function RootLayout({
