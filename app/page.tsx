@@ -260,7 +260,7 @@ function OverviewTable({
       <div className="table-scroll">
         {type === "performance" ? (
           <table className="overview-table performance-table">
-            <thead><tr><th>行政区</th><th>完成率</th><th>回收量</th><th>利润</th><th>司机收益中位数</th></tr></thead>
+            <thead><tr><th>行政区</th><th>完成率</th><th>回收量</th><th>利润</th><th>司机收益<br />中位数</th></tr></thead>
             <tbody>
               {DISTRICTS.map((district) => {
                 const districtMedian = driverMedianByDistrict(district.name);
@@ -278,7 +278,7 @@ function OverviewTable({
           </table>
         ) : (
           <table className="overview-table site-table">
-            <thead><tr><th>行政区</th><th>区域点位数</th><th>点位活跃率</th><th>箱内点位活跃率</th><th>箱外点位活跃率</th></tr></thead>
+            <thead><tr><th>行政区</th><th>区域<br />点位数</th><th>点位<br />活跃率</th><th>箱内点位<br />活跃率</th><th>箱外点位<br />活跃率</th></tr></thead>
             <tbody>
               {DISTRICTS.map((district) => (
                 <tr key={district.name}>
@@ -290,7 +290,6 @@ function OverviewTable({
           </table>
         )}
       </div>
-      <p className="swipe-hint">左右滑动查看完整数据</p>
     </section>
   );
 }
